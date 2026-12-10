@@ -8,6 +8,7 @@ import { Footer } from '@/components/Footer'
 
 export const metadata: Metadata = {
   title: 'Kronops — AI Automation Consulting',
+  alternates: { canonical: '/' },
   description:
     'I go into businesses, find bottlenecks, and implement AI and automation that saves real time and increases profit.',
   openGraph: {
