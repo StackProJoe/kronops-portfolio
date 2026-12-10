@@ -22,5 +22,15 @@
   },
   "observability": {
     "enabled": true
-  }
+  },
+  // kronops.com is served by this Worker. Deploying creates the DNS record
+  // and certificate. The old A record for kronops.com (Vercel, 76.76.21.21)
+  // must be deleted first, or the deploy refuses the domain.
+  // www.kronops.com is redirected to the apex by a Cloudflare Redirect Rule.
+  "routes": [
+    {
+      "pattern": "kronops.com",
+      "custom_domain": true
+    }
+  ]
 }
