@@ -20,6 +20,7 @@ export async function generateMetadata({
   return {
     title: `${project.name} — Kronops`,
     description: project.tagline,
+    alternates: { canonical: `/work/${project.slug}` },
   }
 }
 

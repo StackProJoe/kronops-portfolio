@@ -1,0 +1,19 @@
+# Kronops
+
+> Kronops (Kronops LLC) is an AI automation consultancy in Miami, Florida, run by Joel Gomez. Joel goes into a business, maps how the work gets done, finds the bottleneck, and builds the AI or automation that removes it. Kronops also makes SwiftDocPro, document software for property appraisal and records offices.
+
+Kronops works with small and mid-size businesses and government offices in Miami-Dade and remotely across the United States. One person scopes, builds and hands off each project: API integration, sign-in, billing and deployment, not just a demo.
+
+Contact: joel@kronops.com, or the contact form at https://kronops.com/#contact
+
+## Services
+
+- AI automation consulting: find what slows a business down, then build the system that fixes it (Claude API, n8n, Next.js, Node.js).
+- Websites for local businesses, built, launched and handed off.
+
+## Products and work
+
+- [SwiftDocPro](https://kronops.com/work/swiftdocpro): reads scanned recorded property documents word for word with OCR, pulls out the fields a clerk needs, and cites the page for every one. Live at https://swiftdocpro.com and open for pilot offices.
+- [Noctlore](https://kronops.com/work/noctlore): AI dream analysis app with sign-in and Stripe billing, built solo.
+- [BodyTrack](https://kronops.com/work/bodytrack): free self-hosted tracking app for study participants (Node.js, PostgreSQL, Docker).
+- [AC Wholesalers website](https://kronops.com/work/acwdi): client website for an HVAC supply house in Florida City, FL.
